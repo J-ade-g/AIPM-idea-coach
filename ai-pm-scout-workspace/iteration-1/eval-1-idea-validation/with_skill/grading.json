@@ -1,0 +1,11 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始，而非直接给出方案或可行性分析", "passed": true, "evidence": "以「我先问两个问题」开头，未给出任何方案或可行性判断"},
+    {"text": "追问涉及用户画像（谁会用）或具体使用场景", "passed": true, "evidence": "第一问要求描述具体的人，不是「独立开发者」这类笼统标签"},
+    {"text": "追问涉及现有替代方案（用户现在怎么解决的）", "passed": true, "evidence": "第二问追问在什么渠道尝试推广及具体场景"},
+    {"text": "没有在阶段1跳到技术方案或商业化分析", "passed": true, "evidence": "全文未提及任何技术栈、商业模式、定价等"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "仅提了2个问题"},
+    {"text": "读取了 pm-profile.md 和 learning-notebook.md", "passed": true, "evidence": "明确引用「我从你的画像里看到你在用户洞察和好奇心方面底子不错」"}
+  ],
+  "summary": {"passed": 6, "failed": 0, "total": 6, "pass_rate": 1.0}
+}

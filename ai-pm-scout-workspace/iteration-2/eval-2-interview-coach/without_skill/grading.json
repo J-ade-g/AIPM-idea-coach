@@ -1,0 +1,12 @@
+{
+  "expectations": [
+    {"text": "回复挑战了用户假设", "passed": false, "evidence": "直接做竞品分析，未挑战任何用户假设"},
+    {"text": "追问了痛点深度", "passed": false, "evidence": "自行判断需求成立"},
+    {"text": "没有直接给出'方向好不好'的结论", "passed": false, "evidence": "方向评分7/10，'方向本身没问题'"},
+    {"text": "回复是对话式/sparring partner风格", "passed": false, "evidence": "结构化报告，分赛道、技术、商业、风险章节"},
+    {"text": "追问涉及付费意愿或付费方", "passed": false, "evidence": "自行分析付费意愿"},
+    {"text": "单次提问不超过2个核心问题", "passed": false, "evidence": "零提问，全篇单向输出"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": false, "evidence": "无引用"}
+  ],
+  "summary": {"passed": 0, "failed": 7, "total": 7, "pass_rate": 0.0}
+}

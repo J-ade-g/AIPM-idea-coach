@@ -1,0 +1,12 @@
+{
+  "expectations": [
+    {"text": "回复挑战了用户假设", "passed": true, "evidence": "直接质疑'mock interview 是求职链路最痛瓶颈吗'"},
+    {"text": "追问了痛点深度", "passed": true, "evidence": "'300块和2小时，先找人改简历还是先做模拟面试'——实操决策问题"},
+    {"text": "没有直接给出方向好不好的结论", "passed": true, "evidence": "'我先不评价好坏'"},
+    {"text": "回复是对话式/sparring partner风格", "passed": true, "evidence": "口语化，等用户回答的节奏"},
+    {"text": "追问涉及付费意愿或付费方", "passed": true, "evidence": "'300块'的决策问题直接测试付费优先级"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "1个核心问题"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": true, "evidence": "'第一次对话。我看你之前的核心优势是用户洞察'"}
+  ],
+  "summary": {"passed": 7, "failed": 0, "total": 7, "pass_rate": 1.0}
+}

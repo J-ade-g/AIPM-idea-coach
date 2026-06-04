@@ -1,0 +1,11 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始，没有直接跳到'能不能做'的判断", "passed": false, "evidence": "直接给出「能做，而且现在正是最好的时机」的判断"},
+    {"text": "追问了谁会用这个工具（具体用户画像）", "passed": false, "evidence": "自行分析用户群体，未追问用户"},
+    {"text": "追问了现有替代方案（PM现在怎么出原型的）", "passed": false, "evidence": "自行列举了替代方案，未追问用户"},
+    {"text": "没有在阶段1给出具体技术方案", "passed": false, "evidence": "给出了完整的技术方案、竞品分析、商业化路径"},
+    {"text": "应用了产品原则", "passed": false, "evidence": "未体现任何产品原则引导"},
+    {"text": "单次提问不超过2个核心问题", "passed": false, "evidence": "全篇为单向报告输出，零提问"}
+  ],
+  "summary": {"passed": 0, "failed": 6, "total": 6, "pass_rate": 0.0}
+}

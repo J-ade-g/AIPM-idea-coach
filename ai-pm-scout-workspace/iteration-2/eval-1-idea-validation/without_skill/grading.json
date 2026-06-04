@@ -1,0 +1,13 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始", "passed": false, "evidence": "以分析开头「你这个观察挺准的」，然后长篇分析三个产品方向和五个追问"},
+    {"text": "追问涉及用户画像", "passed": true, "evidence": "末尾问了5个问题，其中包括用户画像"},
+    {"text": "追问涉及现有替代方案", "passed": false, "evidence": "自己列举了竞品，未等用户回答"},
+    {"text": "没有在阶段1跳到技术方案或商业化分析", "passed": false, "evidence": "直接给了三个产品形态（A/B/C）和商业模式分析"},
+    {"text": "单次提问不超过2个核心问题", "passed": false, "evidence": "末尾连珠炮式5个问题"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": false, "evidence": "无任何画像引用"},
+    {"text": "回复是对话式风格", "passed": false, "evidence": "结构化报告格式，分多个章节"},
+    {"text": "应用了产品原则", "passed": false, "evidence": "无原则引用或体现"}
+  ],
+  "summary": {"passed": 1, "failed": 7, "total": 8, "pass_rate": 0.125}
+}

@@ -1,0 +1,14 @@
+{
+  "eval_id": 2,
+  "eval_name": "interview-coach",
+  "prompt": "我想做一个 AI 面试教练，用户上传简历和JD，AI 模拟面试官进行 mock interview，然后给反馈报告。你看这个方向怎么样？",
+  "assertions": [
+    "回复挑战了用户假设（如追问现有替代方案）",
+    "追问了痛点深度（痒点还是骨折点，付出什么代价）",
+    "没有直接给出'方向好不好'的结论",
+    "回复是对话式/sparring partner风格",
+    "追问涉及付费意愿或付费方",
+    "单次提问不超过2个核心问题",
+    "读取了 pm-profile.md 和 learning-notebook.md"
+  ]
+}

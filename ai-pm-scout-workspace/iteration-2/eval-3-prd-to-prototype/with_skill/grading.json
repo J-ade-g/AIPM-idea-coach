@@ -1,0 +1,12 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始", "passed": true, "evidence": "'我想先搞清楚两个问题'"},
+    {"text": "追问了谁会用这个工具", "passed": true, "evidence": "三类具体画像：大厂PM、独立开发者、非技术创业者"},
+    {"text": "追问了现有替代方案", "passed": true, "evidence": "Figma、Axure、口述给开发"},
+    {"text": "没有在阶段1给出技术方案", "passed": true, "evidence": "无技术内容"},
+    {"text": "应用了产品原则", "passed": true, "evidence": "场景驱动、用户画像细分"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "2个问题"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": true, "evidence": "提及了记忆文件"}
+  ],
+  "summary": {"passed": 7, "failed": 0, "total": 7, "pass_rate": 1.0}
+}

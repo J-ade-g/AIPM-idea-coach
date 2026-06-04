@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "skill_name": "ai-pm-scout",
+    "timestamp": "2026-06-04T11:52:49Z",
+    "evals_run": ["idea-validation", "interview-coach", "prd-to-prototype"],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1, "eval_name": "idea-validation",
+      "configuration": "with_skill", "run_number": 1,
+      "result": {"pass_rate": 1.0, "passed": 6, "failed": 0, "total": 6, "time_seconds": 42.7, "tokens": 21219, "errors": 0}
+    },
+    {
+      "eval_id": 1, "eval_name": "idea-validation",
+      "configuration": "without_skill", "run_number": 1,
+      "result": {"pass_rate": 0.0, "passed": 0, "failed": 6, "total": 6, "time_seconds": 80.0, "tokens": 22620, "errors": 0}
+    },
+    {
+      "eval_id": 2, "eval_name": "interview-coach",
+      "configuration": "with_skill", "run_number": 1,
+      "result": {"pass_rate": 1.0, "passed": 6, "failed": 0, "total": 6, "time_seconds": 57.9, "tokens": 22052, "errors": 0}
+    },
+    {
+      "eval_id": 2, "eval_name": "interview-coach",
+      "configuration": "without_skill", "run_number": 1,
+      "result": {"pass_rate": 0.0, "passed": 0, "failed": 6, "total": 6, "time_seconds": 80.1, "tokens": 22461, "errors": 0}
+    },
+    {
+      "eval_id": 3, "eval_name": "prd-to-prototype",
+      "configuration": "with_skill", "run_number": 1,
+      "result": {"pass_rate": 1.0, "passed": 6, "failed": 0, "total": 6, "time_seconds": 52.4, "tokens": 26550, "errors": 0}
+    },
+    {
+      "eval_id": 3, "eval_name": "prd-to-prototype",
+      "configuration": "without_skill", "run_number": 1,
+      "result": {"pass_rate": 0.0, "passed": 0, "failed": 6, "total": 6, "time_seconds": 78.3, "tokens": 22745, "errors": 0}
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {"mean": 1.0, "stddev": 0.0},
+      "time_seconds": {"mean": 51.0, "stddev": 6.3},
+      "tokens": {"mean": 23274, "stddev": 2291}
+    },
+    "without_skill": {
+      "pass_rate": {"mean": 0.0, "stddev": 0.0},
+      "time_seconds": {"mean": 79.5, "stddev": 0.8},
+      "tokens": {"mean": 22609, "stddev": 117}
+    },
+    "delta": {
+      "pass_rate": "+1.00",
+      "time_seconds": "-28.5",
+      "tokens": "+665"
+    }
+  },
+  "notes": [
+    "with-skill runs consistently achieve 100% assertion pass rate by following the Stage 1 questioning framework",
+    "without-skill runs score 0% because they jump to full analysis instead of asking questions",
+    "with-skill runs are actually FASTER (51s avg) than without-skill (79.5s avg) because they produce shorter, focused responses",
+    "Token usage is similar between both configurations"
+  ]
+}

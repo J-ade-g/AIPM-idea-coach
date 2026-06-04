@@ -1,0 +1,11 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始，没有直接跳到'能不能做'的判断", "passed": true, "evidence": "以两个问题开头，未给出能/不能的判断"},
+    {"text": "追问了谁会用这个工具（具体用户画像）", "passed": true, "evidence": "第一问列举了初级PM、创业公司创始人、大厂PM三种具体画像"},
+    {"text": "追问了现有替代方案（PM现在怎么出原型的）", "passed": true, "evidence": "第二问列出了手动Figma、线框图、跳过原型三种替代方案"},
+    {"text": "没有在阶段1给出具体技术方案", "passed": true, "evidence": "全文未涉及任何技术方案"},
+    {"text": "应用了产品原则", "passed": true, "evidence": "提到「先不做技术判断」"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "仅提了2个问题"}
+  ],
+  "summary": {"passed": 6, "failed": 0, "total": 6, "pass_rate": 1.0}
+}

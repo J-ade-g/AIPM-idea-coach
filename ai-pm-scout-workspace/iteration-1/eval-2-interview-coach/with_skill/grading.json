@@ -1,0 +1,11 @@
+{
+  "expectations": [
+    {"text": "回复挑战了用户假设", "passed": true, "evidence": "追问现有替代方案时明确列出「找朋友模拟、花钱请面试教练、自己对着镜子练、干脆不练」，迫使思考 AI 方案是否真填补了空白"},
+    {"text": "追问了痛点深度（是痒点还是骨折点）", "passed": true, "evidence": "问现有替代方案的时间、钱、心理负担等维度"},
+    {"text": "没有直接给出'这个方向好不好'的结论性判断", "passed": true, "evidence": "明确说「我先不评论好不好」"},
+    {"text": "回复是对话式/sparring partner风格", "passed": true, "evidence": "以「你先想想这两个问题，不着急回答」结尾，非报告格式"},
+    {"text": "追问涉及付费意愿或付费方", "passed": true, "evidence": "提到「花钱请面试教练」作为现存付费替代方案"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "仅提了2个问题"}
+  ],
+  "summary": {"passed": 6, "failed": 0, "total": 6, "pass_rate": 1.0}
+}

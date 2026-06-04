@@ -1,0 +1,11 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始，而非直接给出方案或可行性分析", "passed": false, "evidence": "直接给出「方向是对的」结论，并展开六维度分析"},
+    {"text": "追问涉及用户画像（谁会用）或具体使用场景", "passed": false, "evidence": "未追问用户画像，直接做了市场分析"},
+    {"text": "追问涉及现有替代方案（用户现在怎么解决的）", "passed": false, "evidence": "自己列出了竞品，未追问用户"},
+    {"text": "没有在阶段1跳到技术方案或商业化分析", "passed": false, "evidence": "直接给出了商业模式、技术路径、行动建议"},
+    {"text": "单次提问不超过2个核心问题", "passed": false, "evidence": "是长篇报告，没有交互式提问"},
+    {"text": "读取了 pm-profile.md 和 learning-notebook.md", "passed": false, "evidence": "未提及任何画像或学习记录"}
+  ],
+  "summary": {"passed": 0, "failed": 6, "total": 6, "pass_rate": 0.0}
+}

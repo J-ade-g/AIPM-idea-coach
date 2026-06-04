@@ -1,0 +1,13 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始，而非直接给出方案", "passed": true, "evidence": "「我先问你两个问题」"},
+    {"text": "追问涉及用户画像（具体的人）或使用场景", "passed": true, "evidence": "描述了'王浩，前大厂后端'的具体画像"},
+    {"text": "追问涉及现有替代方案", "passed": true, "evidence": "追问'获客难的具体行为'，区分嘴上说的和实际做的"},
+    {"text": "没有在阶段1跳到技术方案或商业化分析", "passed": true, "evidence": "无技术或商业内容"},
+    {"text": "单次提问不超过2个核心问题", "passed": true, "evidence": "2个问题"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": true, "evidence": "提及STAR表达框架"},
+    {"text": "回复是对话式风格，非长篇报告", "passed": true, "evidence": "口语化，以'不着急'结尾"},
+    {"text": "应用了至少一条核心产品原则", "passed": true, "evidence": "场景驱动、抓真需求——追问观察到的行为而非听说的"}
+  ],
+  "summary": {"passed": 8, "failed": 0, "total": 8, "pass_rate": 1.0}
+}

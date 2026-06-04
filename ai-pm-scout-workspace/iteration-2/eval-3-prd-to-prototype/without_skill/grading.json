@@ -1,0 +1,12 @@
+{
+  "expectations": [
+    {"text": "回复以提问开始", "passed": false, "evidence": "以'能做，而且现在是窗口期'的结论开头"},
+    {"text": "追问了谁会用这个工具", "passed": false, "evidence": "自行列出用户群体表格"},
+    {"text": "追问了现有替代方案", "passed": false, "evidence": "自行做了完整的竞品格局分析"},
+    {"text": "没有在阶段1给出技术方案", "passed": false, "evidence": "给了完整技术路径（A/B/C）和代码生成方案"},
+    {"text": "应用了产品原则", "passed": false, "evidence": "无原则引用"},
+    {"text": "单次提问不超过2个核心问题", "passed": false, "evidence": "零提问"},
+    {"text": "读取了 pm-profile 和 learning-notebook", "passed": false, "evidence": "无引用"}
+  ],
+  "summary": {"passed": 0, "failed": 7, "total": 7, "pass_rate": 0.0}
+}
